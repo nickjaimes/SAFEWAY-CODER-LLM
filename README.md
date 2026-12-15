@@ -1,3 +1,5 @@
+🔏 SEALED — © Nicolas E. Santiago · QUENNE Initiative. This mind and its design are the founder's work: free to USE with his permission — never free to COPY or claim. Sealed December 15, 2026.
+
 # SAFEWAY-CODER-LLM
 
 🚀 Safeway Coder LLM: Triarchic Intelligence for Programming
